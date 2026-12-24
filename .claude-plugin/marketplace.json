@@ -1,0 +1,11 @@
+{
+  "name": "beautiful-doc",
+  "owner": { "name": "Omer Ansari" },
+  "plugins": [
+    {
+      "name": "beautiful-doc",
+      "source": "./",
+      "description": "Polished single-file HTML docs with WSJ-style charts, STE-style prose and an ELI5 tab."
+    }
+  ]
+}

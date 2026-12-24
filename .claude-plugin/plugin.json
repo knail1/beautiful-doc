@@ -1,0 +1,10 @@
+{
+  "name": "beautiful-doc",
+  "version": "1.0.0",
+  "description": "Turn a topic or draft into a polished single-file HTML doc: picks format and template, runs ai-wipe, rewrites in ASD-STE100, adds WSJ-style charts, deadpan humor and an ELI5 tab, then QA-checks it on phone widths.",
+  "author": { "name": "Omer Ansari" },
+  "homepage": "https://github.com/knail1/beautiful-doc",
+  "repository": "https://github.com/knail1/beautiful-doc",
+  "license": "MIT",
+  "keywords": ["documentation", "html", "report", "dataviz", "plain-language", "skill"]
+}
